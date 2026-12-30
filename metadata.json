@@ -1,0 +1,6 @@
+{
+  "name": "Shree Krishna Mobile",
+  "description": "Mobile repairing and sales center app for Shree Krishna Mobile with expert technician Sachin Bagali, online WhatsApp appointment booking, gallery, pricing, and digital ID photocard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

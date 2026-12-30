@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Shree Krishna Mobile</string>
+    <string name="shop_name">SHREE KRISHNA MOBILE</string>
+    <string name="shop_tagline">Your Trusted Mobile Repairing Center</string>
+    <string name="shop_subtitle">Professional Mobile Repairing &amp; Sales Center</string>
+    <string name="technician_name">SACHIN BAGALI</string>
+    <string name="technician_role">Lead Chip-Level &amp; Motherboard Specialist</string>
+    <string name="phone_primary">6363076905</string>
+    <string name="phone_secondary">9019551243</string>
+    <string name="email_address">bagalisachin259@gmail.com</string>
+    <string name="footer_motto">Quality Service | Trusted Repairs | Customer Satisfaction</string>
+    <string name="cd_whatsapp">Chat on WhatsApp</string>
+    <string name="cd_call">Call Shop</string>
+    <string name="cd_email">Send Email</string>
+    <string name="cd_close">Close</string>
+</resources>
